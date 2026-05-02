@@ -39,7 +39,6 @@ Compile your program with the library:
 
 Bash
 cc -Wall -Wextra -Werror main.c -L. -lft -o my_program
-Resources
 
 ## Resources
 
